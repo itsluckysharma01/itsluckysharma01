@@ -1,0 +1,54 @@
+{
+  "username": "itsluckysharma01",
+  "name": "Lucky",
+  "fullName": "Lucky Sharma",
+  "role": "Research Scholar at IIT Ropar",
+  "location": "Ropar, India",
+  "photo": "assets/lucky-avatar.png",
+  "crop": [0.28, 0.125, 0.37],
+  "about": [
+    ["Research domain adaptation and transfer learning", "Now"],
+    ["Start Museum Heist with POMDP belief tracking", "12 Mar 2026"],
+    ["Create NETRA for real-time threat detection", "05 Mar 2026"],
+    ["Join GitHub", "23 May 2024"]
+  ],
+  "stack": ["Python", "OpenCV", "Flask", "Docker", "Git", "Jupyter", "YOLOv8", "Pygame"],
+  "projects": [
+    {
+      "name": "Museum Heist",
+      "url": "https://github.com/itsluckysharma01/The-Museum-Heist-Pursuit-Evasion-Simulation_-Cat-and-Mouse-_POMDP-CDAC",
+      "description": "Track a hidden opponent using belief updates and shortest paths.",
+      "language": "Jupyter Notebook", "tags": ["POMDP", "BFS", "Pygame"]
+    },
+    {
+      "name": "NETRA",
+      "url": "https://github.com/itsluckysharma01/NETRA-Network-for-Enhanced-Threat-Recognition-Action-",
+      "description": "Detect potential threats in live video with a computer vision pipeline.",
+      "language": "Python", "tags": ["YOLOv8", "OpenCV", "Flask"]
+    },
+    {
+      "name": "Skin Disease Detection",
+      "url": "https://github.com/itsluckysharma01/Skin_Diseases_Detection_Using_Deep-Learning_30_Classes",
+      "description": "Explore a skin image classifier in a browser-based research demo.",
+      "language": "Jupyter Notebook", "tags": ["Flask", "Docker"]
+    },
+    {
+      "name": "GitHub Profile",
+      "url": "https://github.com/itsluckysharma01/itsluckysharma01",
+      "description": "Turn GitHub activity into animated pixel charts with a daily workflow.",
+      "language": "JavaScript", "tags": ["Node.js", "SVG"]
+    }
+  ],
+  "links": {
+    "Instagram": "https://www.instagram.com/itsluckysharma01?cnvx=bzAxaDV6bGZldDBp",
+    "GitHub": "https://github.com/itsluckysharma01",
+    "LinkedIn": "https://www.linkedin.com/in/itsluckysharma01",
+    "Email": "mailto:itsluckysharma001@gmail.com"
+  },
+  "extras": {
+    "Portfolio": "https://itsluckysharma01.in/",
+    "Hugging Face": "https://huggingface.co/itsluckysharma01",
+    "NETRA demo": "https://huggingface.co/spaces/itsluckysharma01/NETRA-A_Video_Surveillance_Web_Application",
+    "Skin classifier demo": "https://huggingface.co/spaces/itsluckysharma01/Skin_Diseases_Detection_of_30_Classes"
+  }
+}

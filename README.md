@@ -1,125 +1,21 @@
-<div align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/itsluckysharma01/itsluckysharma01/main/assets/lucky-hero-static.svg">
-    <img src="assets/lucky-hero.svg" width="100%" alt="Lucky Sharma — Research Scholar, IIT Ropar. Domain Adaptation and Transfer Learning.">
-  </picture>
-</div>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="Lucky Sharma - Research Scholar at IIT Ropar - Ropar, India"></picture></p>
 
-<br>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="Research domain adaptation and transfer learning - Now, Start Museum Heist with POMDP belief tracking - 12 Mar 2026, Create NETRA for real-time threat detection - 05 Mar 2026, Join GitHub - 23 May 2024"></picture></p>
 
-### 01 · About
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Python, OpenCV, Flask, Docker, Git, Jupyter, YOLOv8, Pygame"></picture></p>
 
-I'm a research scholar at **IIT Ropar** (AI & Data Engineering), working on **domain adaptation and transfer learning**: how to keep a model useful when the data it meets in deployment doesn't look like the data it was trained on. Most of my current work is unsupervised and partial domain adaptation, built on prototypical contrastive learning and optimal transport, across plant-disease imagery and remote-sensing data.
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Commits,324 / PRs,21 / Issues,8 / Stars,46 / Repos,18 / Followers 35 (Sample data)"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Python, JavaScript, HTML, CSS, Shell (Sample data)"></picture></p>
 
-Before the PhD I spent my time on applied ML. At C-DAC Mohali I built a reinforcement-learning SSH honeypot and fine-tuned a small language model for command generation; outside of that I shipped a few vision projects, which you'll find below.
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contributions 785 2025-01-01 / 2025-12-31, Current streak 0 No active days, Longest streak 13 2025-05-20 / 2025-06-01 (Sample data)"></picture></p>
 
-<div align="center"><img src="assets/lucky-divider.svg" width="100%" alt=""></div>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Selected projects"></picture></p>
 
-### 02 · Path so far
+<p align="center"><a href="https://github.com/itsluckysharma01/The-Museum-Heist-Pursuit-Evasion-Simulation_-Cat-and-Mouse-_POMDP-CDAC"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" width="49%" alt="Museum Heist - Track a hidden opponent using belief updates and shortest paths. Jupyter Notebook"></picture></a> <a href="https://github.com/itsluckysharma01/NETRA-Network-for-Enhanced-Threat-Recognition-Action-"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" width="49%" alt="NETRA - Detect potential threats in live video with a computer vision pipeline. Python"></picture></a></p>
 
-| When | What | Where |
-| :-- | :-- | :-- |
-| Jul 2026 – now | PhD Research Scholar, AI & Data Engineering | Indian Institute of Technology Ropar |
-| Jan – Jul 2026 | AI/ML Intern (Work-Based Learning) | C-DAC Mohali, Govt. of India |
-| Aug 2025 – Jan 2026 | Google Campus Ambassador | Govt. College Dharamshala |
-| Jun – Jul 2025 | Hands-on Training, Data Curation & Python | NIELIT Chandigarh (MeitY), Ropar |
-| Aug 2022 – Jun 2026 | B.Tech, Computer Science & Engineering · CGPA 8.01/10 | Government College Dharamshala |
+<p align="center"><a href="https://github.com/itsluckysharma01/Skin_Diseases_Detection_Using_Deep-Learning_30_Classes"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" width="49%" alt="Skin Disease Detection - Explore a skin image classifier in a browser-based research demo. Jupyter Notebook"></picture></a> <a href="https://github.com/itsluckysharma01/itsluckysharma01"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" width="49%" alt="GitHub Profile - Turn GitHub activity into animated pixel charts with a daily workflow. JavaScript"></picture></a></p>
 
-### 03 · Achievements & certifications
+<p align="center"><a href="https://www.instagram.com/itsluckysharma01?cnvx=bzAxaDV6bGZldDBp"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-0-dark.svg"><img src="profile/cards/link-0-light.svg" width="23%" alt="Instagram"></picture></a> <a href="https://github.com/itsluckysharma01"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img src="profile/cards/link-1-light.svg" width="23%" alt="GitHub"></picture></a> <a href="https://www.linkedin.com/in/itsluckysharma01"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img src="profile/cards/link-2-light.svg" width="23%" alt="LinkedIn"></picture></a> <a href="mailto:itsluckysharma001@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><img src="profile/cards/link-3-light.svg" width="23%" alt="Email"></picture></a></p>
 
-**Publication.** *A Comprehensive Analysis of Deep Learning-Based Algorithms for Detection of Skin Diseases.* IJEECE, Research Trend (ISSN 2277-2626), April 2025. [Read the paper ↗](https://drive.google.com/file/d/1bwJhXnyhBQgnhOPy2YTKAiN3Gyd-bRO7/view?usp=sharing)
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" width="100%" alt="git push origin main - Everything up-to-date"></picture></p>
 
-- **Semi-finalist**, Convolve 4.0 — Pan-IIT AI/ML Hackathon, IIT Guwahati (2025)
-- **Participant**, Changethon — National Social Summit, IIT Roorkee (2026)
-- **Google Campus Ambassador**: ran ML and generative-AI workshops and a live Gemini API demo for 400+ students
-
-| Certification | Issuer | Date |
-| :-- | :-- | :-- |
-| Oracle Cloud Infrastructure 2025 Data Science Professional | Oracle University | Sep 2025 |
-| AI–Machine Learning Engineer Foundation Course | Reliance Foundation & Skill India | Nov 2025 |
-| Mastering Machine Learning & Data Science: From Beginner to Expert | GeeksforGeeks | Mar 2026 |
-| Data Analysis: Python and Excel | GeeksforGeeks | Jun 2026 |
-
-<div align="center"><img src="assets/lucky-divider.svg" width="100%" alt=""></div>
-
-### 04 · Selected projects
-
-#### [AI Clinical Skin Disease Detection](https://github.com/itsluckysharma01/Skin_Diseases_Detection_Using_Deep-Learning_30_Classes)
-`EfficientNet` `Python` `Flask` `Docker` `Hugging Face Spaces`
-
-A 30-class skin-condition classifier trained on 6.4K images. It reaches 91% training and 75% validation accuracy, and runs as a browser-based app on Hugging Face Spaces, so nobody has to install anything to try it.
-
-[Repository](https://github.com/itsluckysharma01/Skin_Diseases_Detection_Using_Deep-Learning_30_Classes) · [Live demo ↗](https://huggingface.co/spaces/itsluckysharma01/Skin_Diseases_Detection_of_30_Classes)
-
-#### [NETRA — Smart Video Surveillance](https://github.com/itsluckysharma01/NETRA-Network-for-Enhanced-Threat-Recognition-Action-)
-`YOLOv8` `OpenCV` `Flask` `Python`
-
-Network for Enhanced Threat Recognition & Action. YOLOv8-based video analysis that flags threats in real time (98% detection accuracy) and triggers response actions automatically instead of waiting on someone watching the feed.
-
-[Repository](https://github.com/itsluckysharma01/NETRA-Network-for-Enhanced-Threat-Recognition-Action-) · [Live demo ↗](https://huggingface.co/spaces/itsluckysharma01/NETRA-A_Video_Surveillance_Web_Application)
-
-#### [Museum Heist — Pursuit-Evasion under Partial Observability](https://github.com/itsluckysharma01/The-Museum-Heist-Pursuit-Evasion-Simulation_-Cat-and-Mouse-_POMDP-CDAC)
-`POMDP` `BFS` `Pygame` `Python`
-
-A cat-and-mouse simulation on a 10×10 grid. The guard tracks a hidden intruder with a noisy POMDP belief state and live heatmaps; the intruder switches between four behaviour modes depending on how close the threat is.
-
-[Repository](https://github.com/itsluckysharma01/The-Museum-Heist-Pursuit-Evasion-Simulation_-Cat-and-Mouse-_POMDP-CDAC)
-
-<div align="center"><img src="assets/lucky-divider.svg" width="100%" alt=""></div>
-
-### 05 · Toolkit
-
-| | |
-| :-- | :-- |
-| **Research** | Domain adaptation · Transfer learning · Computer vision · Reinforcement learning |
-| **Languages** | Python · C++ · Java · SQL · JavaScript |
-| **Deep learning** | PyTorch · TensorFlow · scikit-learn · Transformers · OpenCV |
-| **Language models** | LLM fine-tuning · RAG · NLP · Hugging Face |
-| **Data** | NumPy · Pandas · Streamlit · Power BI |
-| **Shipping** | Flask · FastAPI · Docker · Git · CI/CD · MLOps · Render |
-
-### 06 · Contributions
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/itsluckysharma01/itsluckysharma01/output/lucky-heatmap.svg" width="100%" alt="GitHub contribution heatmap for the last 12 months, rebuilt daily from the GitHub GraphQL API">
-</div>
-
-<details>
-<summary>Same year, animated</summary>
-<br>
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsluckysharma01/itsluckysharma01/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsluckysharma01/itsluckysharma01/output/github-contribution-grid-snake.svg">
-    <img src="https://raw.githubusercontent.com/itsluckysharma01/itsluckysharma01/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Snake eating the GitHub contribution grid">
-  </picture>
-</div>
-</details>
-
-### 07 · GitHub at a glance
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/itsluckysharma01/itsluckysharma01/output/lucky-stats.svg" width="100%" alt="GitHub statistics: contributions, streaks, public repositories, stars, followers and language breakdown, rebuilt daily">
-</div>
-
-<sub>Both cards are generated by this repo's own <a href=".github/workflows/snake.yml">workflow</a> from the GitHub GraphQL API and refreshed daily. Public activity only.</sub>
-
-<div align="center"><img src="assets/lucky-divider.svg" width="100%" alt=""></div>
-
-### 08 · Find me
-
-<div align="center">
-  <a href="https://github.com/itsluckysharma01"><img src="assets/links/github.svg" height="56" alt="GitHub: itsluckysharma01"></a>
-  <a href="https://www.linkedin.com/in/itsluckysharma01"><img src="assets/links/linkedin.svg" height="56" alt="LinkedIn: itsluckysharma01"></a>
-  <a href="https://huggingface.co/itsluckysharma01"><img src="assets/links/huggingface.svg" height="56" alt="Hugging Face: itsluckysharma01"></a>
-  <a href="https://itsluckysharma01.in/"><img src="assets/links/portfolio.svg" height="56" alt="Portfolio: itsluckysharma01.in"></a>
-  <a href="mailto:itsluckysharma001@gmail.com"><img src="assets/links/email.svg" height="56" alt="Email: itsluckysharma001@gmail.com"></a>
-</div>
-
-<p align="center"><sub>Open to research collaborations in domain adaptation, transfer learning and robust computer vision.</sub></p>
-
-<br>
-
-<div align="center">
-  <img src="assets/lucky-footer.svg" width="100%" alt="Thanks for stopping by — Lucky Sharma, IIT Ropar">
-</div>
+<p align="center"><a href="https://itsluckysharma01.in/">Portfolio</a> · <a href="https://huggingface.co/itsluckysharma01">Hugging Face</a> · <a href="https://huggingface.co/spaces/itsluckysharma01/NETRA-A_Video_Surveillance_Web_Application">NETRA demo</a> · <a href="https://huggingface.co/spaces/itsluckysharma01/Skin_Diseases_Detection_of_30_Classes">Skin classifier demo</a> · <a href="README.original.md">Original profile</a></p>
