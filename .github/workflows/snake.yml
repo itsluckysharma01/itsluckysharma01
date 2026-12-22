@@ -23,6 +23,11 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
       - name: Generate contribution snake (burgundy)
         uses: Platane/snk/svg-only@v3
         with:
@@ -34,9 +39,8 @@ jobs:
       - name: Generate heatmap and stats cards
         env:
           # The default workflow token can read public contribution data.
-          # Optionally add a read-only PAT as PROFILE_STATS_TOKEN to include
-          # private-contribution counts. Tokens are never written to output.
-          GITHUB_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN || secrets.GITHUB_TOKEN }}
+          # Tokens are never written to output. No personal token is required.
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/profile_cards.py --user "${{ github.repository_owner }}" --out dist
 
       - name: Push to output branch

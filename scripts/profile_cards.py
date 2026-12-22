@@ -40,7 +40,7 @@ query($login: String!, $cursor: String) {
       pageInfo { hasNextPage endCursor }
       nodes {
         stargazerCount
-        languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
+        languages(first: 100, orderBy: {field: SIZE, direction: DESC}) {
           edges { size node { name } }
         }
       }
@@ -233,7 +233,7 @@ def stats(data, updated):
     cur, longest = streaks(data["days"])
     metrics = [
         ("CONTRIBUTIONS", f"{data['total']:,}", "last 12 months"),
-        ("CURRENT STREAK", f"{cur}", "days"),
+        ("CURRENT STREAK", f"{cur}", "days, last 12 months"),
         ("LONGEST STREAK", f"{longest}", "days, last 12 months"),
         ("PUBLIC REPOS", f"{data['repos']}", "original, non-fork"),
         ("STARS", f"{data['stars']}", "on those repos"),
