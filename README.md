@@ -6,7 +6,7 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Commits,467 / PRs,8 / Issues,2 / Stars,157 / Repos,98 / Followers 25"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Jupyter Notebook, JavaScript, CSS, HTML, TypeScript, Other"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contributions 1927 2025-12-21 / 2026-12-25, Current streak 305 2026-02-23 / 2026-12-24, Longest streak 305 2026-02-23 / 2026-12-24"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contributions 1932 2025-12-21 / 2026-12-26, Current streak 306 2026-02-23 / 2026-12-25, Longest streak 306 2026-02-23 / 2026-12-25"></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Selected projects"></picture></p>
 
